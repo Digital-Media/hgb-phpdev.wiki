@@ -16,5 +16,8 @@
 
 
 * Start Virtual Box GUI 
-* Select hgb-phpdev-base Image and clone it to hgb-phpdev-standalone
+* Select hgb-phpdev-base_* Image and clone it to hgb-phpdev-standalone
 * Remove all shared folders added by vagrant
+* Take a snapshot
+* Add content to a code-Folder in VitrualBox VMs/hgb-phpdev-standalone, that can be mapped bei Vagrantfile in hgb-phpdev
+* Zip the files in VirtualBox VMs and upload it to FHOOE-Cloud
