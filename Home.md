@@ -16,8 +16,8 @@
 * Select hgb-phpdev-base_* Image, built by steps above
 * Remove all shared folders added by vagrant
 * Clone hgb-phpdev-base_* Image to hgb-phpdev-standalone
-* Remove all other Rules. Deactivate HostOnlyNetworkAdapter
-* Add two NAT-Rules for access via http and https. 
+* Remove all NAT Rules. Deactivate HostOnlyNetworkAdapter
+* Add two new NAT-Rules for access via http and https. 
 
 Name  | Protocol | Host-IP | Host-Port | Guest-IP | Guest-Port
 ----- | -------- | ------- | --------- | -------- | ----------
