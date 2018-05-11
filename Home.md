@@ -18,9 +18,9 @@
 * Clone hgb-phpdev-base_* Image to hgb-phpdev-standalone
 * Remove all other Rules. Deactivate HostOnlyNetworkAdapter
 * Add two NAT-Rules for Access via http and https. 
-** Name  Protokoll Host-IP Host-Port Guest-IP Guest-Port
-** http        TCP    leer       80      leer         80
-** https       TCP    leer      443      leer        443
+* Name  Protokoll Host-IP Host-Port Guest-IP Guest-Port
+* http        TCP    leer       80      leer         80
+* https       TCP    leer      443      leer        443
 * Start image and change Redirect permanent to "https://localhost" in /etc/apache2/sites-enabled/000-default-sites
 * Take a snapshot
 * Add content to a code-Folder in VitrualBox VMs/hgb-phpdev-standalone, that can be mapped bei Vagrantfile in hgb-phpdev
