@@ -14,6 +14,9 @@
   * \# config.ssh.password = "vagrant"
   * \# config.ssh.insert_key = false
 
+* If the keyboard is not set to german
+  * `sudo dpkg-reconfigure keyboard-configuration`
+
 # Clean reinstall if steps before didn't help
 
 * Windows:
