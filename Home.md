@@ -11,6 +11,7 @@
 
 # Building a Virtual Box Image, not using Vagrant to start
 
+* Installation is the same as above in section Install in README, but you need not install Vagrant
 * Virtual Machine is powered off
 * Start Virtual Box GUI 
 * Select hgb-phpdev-base_* Image, built by steps above
@@ -27,5 +28,15 @@ https |      TCP |    leer |      443  |     leer |        443
 
 * Start image and change Redirect Rule in /etc/apache2/sites-enabled/000-default.conf to "Redirect permanent / https://localhost/"
 * Take a snapshot
-* Add content to a code-Folder in VitrualBox VMs/hgb-phpdev-standalone, that can be mapped bei Vagrantfile in hgb-phpdev
-* Zip the files in VirtualBox VMs and upload it to FHOOE-Cloud
+* Add content to a code-Folder in VitrualBox VMs/hgb-phpdev-standalone, 
+
+* Start Virtual Box GUI 
+* Go to Maschine -> Add and select the vbox file from the file system
+* Add a shared folder. Add the provided code folder from the host maschine and map it to code
+* Start Box
+* Login with vagrant/vagrant
+* In Shell start ``sudo mount -t vboxsf -o umask=0022,gid=33,uid=33 code /var/www/html/code``.
+
+# Test Installation and Mapping
+  * https://localhost/code
+  * https://localhost/phpmyadmin
