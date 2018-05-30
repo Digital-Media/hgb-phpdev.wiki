@@ -21,6 +21,7 @@
 
 Name  | Protocol | Host-IP | Host-Port | Guest-IP | Guest-Port
 ----- | -------- | ------- | --------- | -------- | ----------
+ssh   |      TCP |    leer |       22  |     leer |         22
 http  |      TCP |    leer |       80  |     leer |         80
 https |      TCP |    leer |      443  |     leer |        443
 
