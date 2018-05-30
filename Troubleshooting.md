@@ -1,4 +1,4 @@
-# Troubleshooting tips
+# Basic Troubleshooting Tips
 
 * Activate virtualization in BIOS/UEFI. Press F2, F10, F12, Esc during startup of your computer.
   * see documentation of your computer for more details.
