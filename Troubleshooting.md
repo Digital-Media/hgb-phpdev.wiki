@@ -10,7 +10,9 @@
 * If something goes wrong. vagrant doesn't start, hangs or throws errors.
   * Try ``vagrant halt`` and start again with ``vagrant reload``
   * or ``vagrant destroy`` and start again with ``vagrant up``
-* For more tips see the Wiki
+* If vagrant hangs during ``default: SSH auth method: private key`` uncomment the following two lines in the Vagrantfile
+  * \# config.ssh.password = "vagrant"
+  * \# config.ssh.insert_key = false
 
 # Clean reinstall if steps before didn't help
 
