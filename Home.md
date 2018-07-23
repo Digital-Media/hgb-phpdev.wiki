@@ -1,6 +1,6 @@
 # How this box was built
 
-* ``vagrant up`` with [hgb-phpdev-base](https://app.vagrantup.com/fhooe/boxes/hgb-phpdev/versions/1.0.1)
+* ``vagrant up`` with [hgb-phpdev-base]https://github.com/Digital-Media/hgb-phpdev/tree/master/hgb-phpdev-base)
 * connect via ``vagrant ssh``
 * In ssh-Terminal: ``sudo dpkg-reconfigure keyboard-configuration``
 * In ssh-Terminal: Follow the instructions to switch keyboard layout to german
