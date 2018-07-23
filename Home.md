@@ -6,7 +6,7 @@
 * In ssh-Terminal: Follow the instructions to switch keyboard layout to german
 * In ssh-Terminal: ``exit``
 * In Powershell: ``vagrant halt``
-* In Powershell: ``vagrant package --output hgb-phpdev-base.box``
+* In Powershell: ``vagrant package --output hgb-phpdev.box``
 * Upload the box to [packagist.org](https://app.vagrantup.com/fhooe/boxes/hgb-phpdev)
 
 # Building a Virtual Box Image, not using Vagrant to start
