@@ -7,7 +7,7 @@
 * In ssh-Terminal: ``exit``
 * In Powershell: ``vagrant halt``
 * In Powershell: ``vagrant package --output hgb-phpdev.box``
-* Upload the box to [packagist.org](https://app.vagrantup.com/fhooe/boxes/hgb-phpdev)
+* Upload the box to [vagrantcloud](https://app.vagrantup.com/fhooe/boxes/hgb-phpdev)
 
 # Building a Virtual Box Image, not using Vagrant to start
 
