@@ -4,6 +4,7 @@
 * connect via ``vagrant ssh``
 * In ssh-Terminal: ``sudo dpkg-reconfigure keyboard-configuration``
 * In ssh-Terminal: Follow the instructions to switch keyboard layout to german
+* copy bs.sh,  mount.sh,  rechte.sh,  startES.sh,  stopES.sh to /home/vagrant/bin$
 * In ssh-Terminal: ``exit``
 * In Powershell: ``vagrant halt``
 * In Powershell: ``vagrant package --output hgb-phpdev.box``
